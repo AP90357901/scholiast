@@ -1,0 +1,18 @@
+{
+ "format": 1,
+ "channel": "stable",
+ "seq": 1,
+ "date": "2026-12-24 18:33:15",
+ "version": "3.4.0",
+ "model": "GigaChat/GigaChat-4-708B-A41",
+ "notes": "Помощник видит данные Scholion на этом компьютере сразу, без копии. Перед первым вопросом о настоящих данных спрашивается согласие.",
+ "file": {
+  "name": "agent-3.4.0.tar.gz",
+  "size": 68530,
+  "sha256": "0bdb159978f0a6d7136f809e1f46ee0cd6eee05ae1e66c30193077622f455491"
+ },
+ "sources": [
+  "https://raw.githubusercontent.com/AP90357901/scholiast/main",
+  "https://cdn.jsdelivr.net/gh/AP90357901/scholiast@main"
+ ]
+}
