@@ -1,0 +1,18 @@
+{
+ "format": 1,
+ "channel": "doctor",
+ "seq": 1,
+ "date": "2026-12-24 17:22:07",
+ "version": "3.3.0",
+ "model": "GigaChat/GigaChat-4-708B-A41",
+ "notes": "К вопросу можно приложить PDF с текстом (до 60 страниц). Обновление рассчитано на любые будущие версии.",
+ "file": {
+  "name": "agent-3.3.0.tar.gz",
+  "size": 66639,
+  "sha256": "be45c42805bcecf853937bdca8f79cb3c482e98ce367a3dbacca31034606426c"
+ },
+ "sources": [
+  "https://raw.githubusercontent.com/AP90357901/scholiast/main",
+  "https://cdn.jsdelivr.net/gh/AP90357901/scholiast@main"
+ ]
+}
